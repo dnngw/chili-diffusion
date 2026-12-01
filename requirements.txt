@@ -1,0 +1,22 @@
+# Shared notebook environment (Python 3.10+).
+# Install a compatible CUDA build of torch/torchvision for your runtime first.
+# These are dependency declarations, not a lock file from the original runs.
+torch>=2.4
+torchvision>=0.19
+numpy
+pandas
+Pillow
+matplotlib
+scikit-learn
+scipy
+ImageHash
+timm
+torch-fidelity
+diffusers
+transformers
+accelerate
+peft
+safetensors
+statsmodels
+ipykernel
+jupyterlab

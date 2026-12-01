@@ -1,0 +1,35 @@
+# Experiment data and generated artifacts
+/data/*
+!/data/.gitkeep
+/synth/
+/lora/
+/results_diffusion/
+/preview_sd_lora_*.jpg
+/environment-*.txt
+*.pt
+*.pth
+*.ckpt
+*.safetensors
+
+# Local caches and environments
+.cache/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv/
+venv/
+.pytest_cache/
+.ruff_cache/
+
+# Local configuration and credentials
+.env
+.env.*
+.aws/
+.codex/
+.agents/
+
+# Editor and OS files
+.DS_Store
+._*
+.idea/
+.vscode/
